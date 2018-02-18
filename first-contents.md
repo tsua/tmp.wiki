@@ -6,3 +6,7 @@
 
 ## Task
 test
+
+```
+kubectl get all
+```
